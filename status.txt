@@ -1,0 +1,40 @@
+15:01:09 budget pace: 70 calls/min, 53 min to reset, slots allowed 54
+15:01:23 budget (App token, limit 15000): core 14535, graphql 10000, queue 31539, busy 54/54
+15:01:23 review disk: 30426 MB free, checkout budget 64
+15:01:23 budget pace: 49 calls/min, 52 min to reset, slots allowed 54
+15:01:29 queue: ordering failed, keeping the current queue and incoming rows
+15:01:37 queue: ordering failed, keeping the current queue and incoming rows
+15:01:38 budget (App token, limit 15000): core 14530, graphql 10000, queue 31526, busy 50/54
+15:01:38 review disk: 32839 MB free, checkout budget 64
+15:01:39 budget pace: 39 calls/min, 52 min to reset, slots allowed 54
+15:01:44 queue: ordering failed, keeping the current queue and incoming rows
+15:01:51 queue: ordering failed, keeping the current queue and incoming rows
+15:01:54 budget (App token, limit 15000): core 14525, graphql 10000, queue 31526, busy 50/54
+15:01:54 review disk: 31523 MB free, checkout budget 64
+15:01:54 budget pace: 32 calls/min, 52 min to reset, slots allowed 54
+15:01:59 queue: ordering failed, keeping the current queue and incoming rows
+15:02:07 budget (App token, limit 15000): core 14522, graphql 10000, queue 31526, busy 50/54
+15:02:07 review disk: 29583 MB free, checkout budget 64
+15:02:08 budget pace: 25 calls/min, 52 min to reset, slots allowed 54
+15:02:10 queue: ordering failed, keeping the current queue and incoming rows
+15:02:20 merger: prepared sparse checkout for slot 36
+15:02:21 merger: prepared sparse checkout for slot 34
+15:02:21 merger: prepared sparse checkout for slot 26
+15:02:21 queue: ordering failed, keeping the current queue and incoming rows
+15:02:23 budget (App token, limit 15000): core 14516, graphql 10000, queue 31526, busy 53/54
+15:02:23 review disk: 28644 MB free, checkout budget 64
+15:02:23 budget pace: 24 calls/min, 51 min to reset, slots allowed 54
+15:02:30 queue: ordering failed, keeping the current queue and incoming rows
+15:02:35 merger: prepared sparse checkout for slot 52
+15:02:38 queue: ordering failed, keeping the current queue and incoming rows
+15:02:38 budget (App token, limit 15000): core 14484, graphql 10000, queue 31526, busy 54/54
+15:02:38 review disk: 29051 MB free, checkout budget 64
+15:02:38 budget pace: 58 calls/min, 51 min to reset, slots allowed 54
+15:02:44 writer fallback: 43/48 individual, slot=4, builder=group, reason=other-refusal
+15:02:52 budget (App token, limit 15000): core 14442, graphql 10000, queue 31522, busy 54/54
+15:02:52 review disk: 29035 MB free, checkout budget 64
+15:02:52 budget pace: 98 calls/min, 51 min to reset, slots allowed 54
+15:03:06 queue: ordering failed, keeping the current queue and incoming rows
+15:03:08 budget (App token, limit 15000): core 14426, graphql 10000, queue 31522, busy 49/54
+15:03:08 review disk: 29391 MB free, checkout budget 64
+15:03:08 budget pace: 85 calls/min, 51 min to reset, slots allowed 54
